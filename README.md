@@ -1,2 +1,3 @@
 # Python_Lessons
-My Personal Python Lessons from Coursera Online
+This repository file is all my learnings from Coursera Online Courses.
+I am very new to Python and learning new things everyday!
